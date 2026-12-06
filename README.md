@@ -1,7 +1,9 @@
 # Clinical EEG Language Model (CLEM): Neural Signals Generate Clinical Notes in the Wild
 
+[![Project Page](https://img.shields.io/badge/Project-Page-3D3A9E.svg)](https://www.jathurshanpradeepkumar.com/CELM/)
 [![arXiv](https://img.shields.io/badge/arXiv-2601.22197-b31b1b.svg)](https://arxiv.org/abs/2601.22197)
-[![Slides](https://img.shields.io/badge/Slides-PDF-F5A623.svg)](https://drive.google.com/file/d/13Nb880p0EKJfzANlibfvUjC96GMdsvHG/view?usp=sharing)
+[![Slides](https://img.shields.io/badge/Slides-PDF-F5A623.svg)](https://drive.google.com/file/d/1dA_1deB02iagF1ISNQ90enl6j97cQ9PE/view?usp=sharing)
+[![Poster](https://img.shields.io/badge/Poster-PDF-0F766E.svg)](https://drive.google.com/file/d/1WWVrYesvvv0ITOxZmuAAntlezjedRDsa/view?usp=sharing)
 [![Workshop](https://img.shields.io/badge/ICLR_2026-Workshop_on_MultiModal_Intelligence-4b44ce.svg)](https://openreview.net/forum?id=OgSSKlnfBQ)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![GitHub Stars](https://img.shields.io/github/stars/Jathurshan0330/CELM?style=social)](https://github.com/Jathurshan0330/CELM)
